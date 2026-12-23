@@ -18,6 +18,23 @@ Traditional home automation systems often provide limited control and monitoring
 - IoT Communication
 - Sensors and Electronic Components
 - Embedded C / Arduino IDE
+## Hardware Components
+
+The proposed system uses the following hardware components:
+
+| Component | Purpose |
+|---|---|
+| ESP32 DevKit V1 | Main microcontroller |
+| PAJ7620U2 | Contactless gesture recognition |
+| INA219 | DC voltage and current monitoring |
+| MQ-6 | LPG gas detection |
+| 4-Channel Relay Module | Appliance switching |
+| Buzzer | Audible gas leakage alert |
+| LED and Resistor | Visual warning indicator |
+| Regulated DC Supply | Power supply |
+| DC Demonstration Loads | Demonstration of appliance control |
+| Connecting Wires and Enclosure | Circuit connections and assembly |
+
 
 ## Project Objectives
 1. Develop a smart home appliance control system.
@@ -25,6 +42,26 @@ Traditional home automation systems often provide limited control and monitoring
 3. Implement LPG leakage detection.
 4. Provide alerts for improved household safety.
 5. Explore IoT-based home automation.
+## Simulation and Results
+
+The proposed system was simulated using the Wokwi ESP32 simulator and integrated with the Blynk IoT platform.
+
+### Simulation Results
+
+- **Load Control:** Successfully demonstrated independent ON/OFF control of four simulated loads using push buttons and LEDs.
+- **Gas Leakage Alert:** The threshold-based gas-alert logic passed 20 out of 20 simulated checks.
+- **Power Monitoring:** Simulated voltage, current and power calculations were verified using variable input values.
+- **Energy Monitoring:** Accumulated energy increased with simulated power consumption.
+- **IoT Communication:** ESP32 successfully connected to Blynk Cloud.
+- **Remote Monitoring:** Load states and simulated electrical and gas readings were displayed on the Blynk dashboard.
+
+### Simulation Tools
+
+- Wokwi ESP32 Simulator
+- Arduino Framework
+- Blynk IoT Cloud
+
+**Note:** These results are based on software simulation. Physical sensor accuracy, hardware performance and real-world testing are planned for Phase II.
 
 ## Project Status
 **Currently in Progress – Major Project Phase I**
