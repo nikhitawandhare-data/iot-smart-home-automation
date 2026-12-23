@@ -2,6 +2,11 @@
 
 ## Project Overview
 This project focuses on developing an IoT-based smart home automation system using the ESP32 microcontroller. The proposed system aims to provide convenient appliance control, monitor electrical power consumption, and detect LPG gas leakage to improve household safety.
+## System Architecture
+
+The system uses the ESP32 as its main controller. It receives inputs from the gesture and gas sensors, monitors electrical parameters, controls connected loads, and communicates with the Blynk IoT dashboard through Wi-Fi.
+
+![System Block Diagram](documentation/system-block-diagram.png)
 
 ## Problem Statement
 Traditional home automation systems often provide limited control and monitoring capabilities. This project aims to integrate appliance control, power monitoring, and gas leakage detection into a single IoT-based system.
